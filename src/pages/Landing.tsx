@@ -44,9 +44,9 @@ const Landing = () => {
   return (
     <div className="landing-page">
       <SEO 
-        title="AssetGuardian.ai — Predictive Maintenance & Technician Assist"
-        description="AI platform for schools, hospitals, retail, and HVAC companies. Predict failures, guide technicians, and resolve issues first time."
-        keywords="predictive maintenance, technician assist, AI facility management, retail maintenance, school maintenance, hospital maintenance, HVAC service, first-time fix, mobile technician, field support"
+        title="Predictive Maintenance for HVAC & Chillers | AssetGuardian.ai"
+        description="AssetGuardian watches your HVAC units and chillers, flags a slow refrigerant leak or worn filter, and gets a work order moving before the AC quits on a Saturday."
+        keywords="predictive maintenance software, HVAC downtime monitoring, chiller monitoring software, commercial HVAC maintenance, facility maintenance software"
       />
       <LandingHeader />
       <LandingHero onRequestAccess={() => setIsModalOpen(true)} />

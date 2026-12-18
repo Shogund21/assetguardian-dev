@@ -7,9 +7,9 @@ const Product = () => {
   return (
     <div className="landing-page">
       <SEO 
-        title="AssetGuardian.ai Product Overview"
-        description="AI Predictive Maintenance, Technician Assist, sensor hub, and ROI reporting for facilities"
-        keywords="AI predictive maintenance, technician assist, sensor hub, ROI reporting, facility management platform, energy saving"
+        title="HVAC Monitoring, Work Orders & Maintenance Records"
+        description="See how AssetGuardian tracks HVAC units and chillers, predicts failures early, and keeps technician work orders and maintenance records in one searchable place."
+        keywords="HVAC equipment monitoring software, chiller monitoring software, work order management software for HVAC, maintenance documentation software"
       />
       <LandingHeader />
       

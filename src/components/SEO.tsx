@@ -11,9 +11,9 @@ interface SEOProps {
 }
 
 export const SEO = ({
-  title = "AssetGuardian.ai - AI-Powered Asset Management Platform | Intelligent Asset Tracking",
-  description = "Revolutionary AI-powered asset management platform. Predict failures, optimize performance, and reduce downtime with advanced machine learning. Enterprise-ready solution.",
-  keywords = "AI asset management, artificial intelligence asset tracking, machine learning asset optimization, predictive maintenance, smart asset management",
+  title = "Predictive Maintenance for HVAC & Chillers | AssetGuardian.ai",
+  description = "AssetGuardian flags HVAC and chiller problems before they cause downtime, and keeps technician work orders and maintenance records in one place.",
+  keywords = "predictive maintenance software, HVAC downtime monitoring, chiller monitoring software, commercial HVAC maintenance, facility maintenance software",
   image = "/lovable-uploads/91b3768c-9bf7-4a1c-b2be-aea61a3ff3be.png",
   url = "https://assetguardian.ai",
   type = "website",

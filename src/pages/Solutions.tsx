@@ -7,9 +7,9 @@ const Solutions = () => {
   return (
     <div className="landing-page">
       <SEO 
-        title="Predictive Maintenance Solutions for Facilities"
-        description="AI-driven maintenance solutions for retail, schools, hospitals, and HVAC service companies"
-        keywords="predictive maintenance solutions, retail facilities, school maintenance, hospital maintenance, HVAC service"
+        title="Predictive Maintenance for Retail, CRE & HVAC Teams"
+        description="Equipment monitoring and predictive alerts for retail chains, property managers, and HVAC service companies running multiple sites. Catch problems before they become a Saturday breakdown."
+        keywords="predictive maintenance software for retail chains, HVAC maintenance software for property management, predictive maintenance software for HVAC contractors"
       />
       <LandingHeader />
       
