@@ -48,6 +48,46 @@ const Product = () => {
               </div>
             </div>
 
+            <section aria-labelledby="before-something-breaks-heading" className="mb-16 rounded-lg border border-white/10 bg-white/5 p-8">
+              <div className="max-w-4xl mx-auto">
+                <h2 id="before-something-breaks-heading" className="text-3xl font-bold mb-6">
+                  What You Actually See Before Something Breaks
+                </h2>
+                <div className="space-y-6 text-lg leading-relaxed text-gray-300">
+                  <p>
+                    Most of what gets called "predictive maintenance" is really just a prettier version of a maintenance calendar. Change the filter every 90 days whether it needs it or not. Call the vendor for an annual inspection. That's preventive, not predictive, and it doesn't help you on the week your chiller starts drifting outside normal range for reasons the calendar never saw coming.
+                  </p>
+                  <p>
+                    Here's what an actual alert looks like in AssetGuardian.
+                  </p>
+                  <p>
+                    A rooftop unit's discharge pressure creeps up three psi a day for a week straight. Nothing dramatic, nothing a technician walking past would notice, but the trend is there in the readings. The system flags it, and you get a notification on your phone with the unit ID, the reading history behind it, and a plain description of what's drifting and why it matters. Same thing happens with a compressor pulling slightly higher amp draw each week, or a chiller's superheat climbing a few degrees at a time, the kind of slow pattern that's easy to miss on a monthly walkthrough but obvious once you're looking at three weeks of data side by side.
+                  </p>
+                  <p>
+                    The alert doesn't just sit in an inbox. It creates a work order automatically, tied to that specific piece of equipment, and you can assign it to whichever technician is covering that site. The technician shows up already knowing what to check instead of starting from a cold read of the unit. Once the visit's done, the inspection notes and whatever got repaired or adjusted go into that unit's history, so the next person who looks at it (you, a different tech, an insurance inspector, whoever) sees the whole story, not just a service date.
+                  </p>
+                  <p>
+                    That's the actual mechanism behind "catch it before it fails": readings tracked over time, a threshold or a trend that says something's off, a work order that gets created without someone having to remember to create it, and a record that doesn't disappear into a notebook in somebody's truck. None of this requires new sensors on equipment that doesn't have any, and it doesn't replace your technician. It just means the technician's next call is the one you scheduled on a Tuesday afternoon instead of the one that comes in at 2am on a Saturday.
+                  </p>
+                  <p>
+                    If you're running one site or five, the math is the same. A scheduled repair costs a fraction of an emergency one, and a unit that gets caught mid-drift almost never becomes a full outage. That's the whole case for this, not a bigger one.
+                  </p>
+                </div>
+                <div className="mt-8 flex flex-col sm:flex-row gap-4">
+                  <Link to="/results">
+                    <Button variant="outline" size="lg" className="bg-transparent border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-4 h-auto font-semibold w-full">
+                      See How It Works
+                    </Button>
+                  </Link>
+                  <Link to="/book-demo">
+                    <Button size="lg" className="bg-yellow-500 text-black hover:bg-yellow-400 text-lg px-8 py-4 h-auto font-semibold w-full">
+                      Book Demo
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+            </section>
+
             {/* Digital Twin Technology */}
             <div className="mb-16">
               <div className="bg-white/5 p-8 rounded-lg border border-white/10">
